@@ -1,26 +1,26 @@
 class Inkflow < Formula
   desc "Local-first hand-drawn whiteboard with a local server and MCP"
   homepage "https://github.com/Akashdeep-Patra/inkflow"
-  version "1.1.0"
+  version "1.2.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/Akashdeep-Patra/inkflow/releases/download/v1.1.0/inkflow-darwin-arm64"
-      sha256 "3d4d5d9562ed003b76ac1a62d0fe6b2eb257e4eb7c71250c98105ca94f11406b"
+      url "https://github.com/Akashdeep-Patra/inkflow/releases/download/v1.2.0/inkflow-darwin-arm64"
+      sha256 "93cbf335fa0afc28fb7a30148404540e3a6021668b97e7a24f6672e5b6bb24aa"
     else
-      url "https://github.com/Akashdeep-Patra/inkflow/releases/download/v1.1.0/inkflow-darwin-x64"
-      sha256 "72570d10dd2db78995580fb40e2f077b8b2071c39084e7c9f2097ef647509827"
+      url "https://github.com/Akashdeep-Patra/inkflow/releases/download/v1.2.0/inkflow-darwin-x64"
+      sha256 "580bc0aba711928fcd76f91ef0daadb75f576ecc43ea8fa49c5383d44bbf7dee"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/Akashdeep-Patra/inkflow/releases/download/v1.1.0/inkflow-linux-arm64"
-      sha256 "f3b986750b6006a21d608b9e700bb37b568eff730881b127272b834fe10d9e21"
+      url "https://github.com/Akashdeep-Patra/inkflow/releases/download/v1.2.0/inkflow-linux-arm64"
+      sha256 "8218e89822953bca97ac975fe7e5b80aa26930fa6ee018fea191a4141c3d6435"
     else
-      url "https://github.com/Akashdeep-Patra/inkflow/releases/download/v1.1.0/inkflow-linux-x64"
-      sha256 "4897f22292430d1355f80cb5beb7c562d05a8420a7a63029038ff76bd1f4dd88"
+      url "https://github.com/Akashdeep-Patra/inkflow/releases/download/v1.2.0/inkflow-linux-x64"
+      sha256 "149c4e6eb1a9a357ff888f17b0375140f20345f3a187063d0413be4122207038"
     end
   end
 
